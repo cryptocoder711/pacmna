@@ -1,0 +1,7 @@
+services:
+  - type: static
+    name: pacman-bnb
+    env: static
+    buildCommand: ""
+    publishPath: .
+    pullRequestPreviewsEnabled: true
